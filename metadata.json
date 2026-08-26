@@ -1,0 +1,7 @@
+{
+  "name": "Pluscuamperfecto: Իսպաներեն / Spanish Grammar",
+  "description": "Իսպաներեն Pretérito Pluscuamperfecto-ի ինտերակտիվ վարժություններ հայերեն բացատրություններով, քայլ առ քայլ առաջադրանքներով և աուդիո արտասանությամբ:",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
